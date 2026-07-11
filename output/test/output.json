@@ -1,0 +1,1217 @@
+{
+  "meta": {
+    "column_width": 390.0,
+    "text_width": 390.0,
+    "line_height": 14.5,
+    "line_width": 390.0,
+    "text_height": 548.5,
+    "paper_height": 794.96999,
+    "head_sep": 25.0,
+    "foot_skip": 30.0
+  },
+  "elements": {
+    "1": [
+      {
+        "type": "title",
+        "bbox": [
+          12785181,
+          44084747,
+          27358239,
+          43140848
+        ],
+        "page": 1,
+        "base_x": 12785181,
+        "base_y": 43140848,
+        "width": 222.36723,
+        "height": 14.40277,
+        "depth": 0.0,
+        "start_line": 16,
+        "end_line": 16,
+        "order": 1
+      },
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          36303701,
+          15722603,
+          35517271
+        ],
+        "page": 1,
+        "base_x": 7716863,
+        "base_y": 35517271,
+        "width": 122.15791,
+        "height": 11.99998,
+        "depth": 0.0,
+        "start_line": 29,
+        "end_line": 29,
+        "order": 2
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          34585568,
+          32851230,
+          33635296
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 35,
+        "end_line": 35,
+        "tex_line": 283,
+        "debug": {
+          "line_number": 35,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 3
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          33003073,
+          32851230,
+          32052801
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 39,
+        "end_line": 39,
+        "tex_line": 290,
+        "debug": {
+          "line_number": 39,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 4
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          32052801,
+          32851230,
+          31102529
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 43,
+        "end_line": 43,
+        "tex_line": 290,
+        "debug": {
+          "line_number": 43,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 5
+      },
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          29418957,
+          17754088,
+          28412327
+        ],
+        "page": 1,
+        "base_x": 7716863,
+        "base_y": 28632527,
+        "width": 153.15591,
+        "height": 11.99998,
+        "depth": 3.35999,
+        "start_line": 50,
+        "end_line": 50,
+        "order": 6
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          27700824,
+          32851230,
+          26750552
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 56,
+        "end_line": 56,
+        "tex_line": 301,
+        "debug": {
+          "line_number": 56,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 7
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          26118329,
+          32851230,
+          25168057
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 60,
+        "end_line": 60,
+        "tex_line": 305,
+        "debug": {
+          "line_number": 60,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 8
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          25151672,
+          32851230,
+          24201400
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 64,
+        "end_line": 64,
+        "tex_line": 310,
+        "debug": {
+          "line_number": 64,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 9
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          24217785,
+          32851230,
+          23267513
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 68,
+        "end_line": 68,
+        "tex_line": 310,
+        "debug": {
+          "line_number": 68,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 10
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          23420429,
+          32851230,
+          22470157
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 72,
+        "end_line": 72,
+        "tex_line": 310,
+        "debug": {
+          "line_number": 72,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 11
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          22317241,
+          32851230,
+          21366969
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 76,
+        "end_line": 76,
+        "tex_line": 315,
+        "debug": {
+          "line_number": 76,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 12
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          21366969,
+          32851230,
+          20416697
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 80,
+        "end_line": 80,
+        "tex_line": 315,
+        "debug": {
+          "line_number": 80,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 13
+      },
+      {
+        "type": "math",
+        "bbox": [
+          16385386,
+          19295273,
+          23758033,
+          18436081
+        ],
+        "page": 1,
+        "base_x": 16385386,
+        "base_y": 18669069,
+        "width": 112.49768,
+        "height": 9.55513,
+        "depth": 3.55513,
+        "start_line": 87,
+        "end_line": 87,
+        "order": 14
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          18101738,
+          32851230,
+          17151466
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 90,
+        "end_line": 90,
+        "tex_line": 323,
+        "debug": {
+          "line_number": 90,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 15
+      },
+      {
+        "type": "math",
+        "bbox": [
+          18415439,
+          16288574,
+          21727981,
+          13179312
+        ],
+        "page": 1,
+        "base_x": 18415439,
+        "base_y": 14537335,
+        "width": 50.54538,
+        "height": 26.72179,
+        "depth": 20.72179,
+        "start_line": 97,
+        "end_line": 97,
+        "order": 16
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          12863200,
+          32851230,
+          11912928
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 100,
+        "end_line": 100,
+        "tex_line": 334,
+        "debug": {
+          "line_number": 100,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 17
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          12109536,
+          32851230,
+          11159264
+        ],
+        "page": 1,
+        "column": 1,
+        "start_line": 104,
+        "end_line": 104,
+        "tex_line": 336,
+        "debug": {
+          "line_number": 104,
+          "lines_count": 1,
+          "page": 1,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 18
+      }
+    ],
+    "2": [
+      {
+        "type": "math",
+        "bbox": [
+          14890302,
+          45958880,
+          25253119,
+          45172448
+        ],
+        "page": 2,
+        "base_x": 14890302,
+        "base_y": 45369056,
+        "width": 158.12404,
+        "height": 9.0,
+        "depth": 3.0,
+        "start_line": 111,
+        "end_line": 111,
+        "order": 1
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          44790156,
+          32851230,
+          43839884
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 114,
+        "end_line": 114,
+        "tex_line": 353,
+        "debug": {
+          "line_number": 114,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 2
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          43721606,
+          32851230,
+          42771334
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 118,
+        "end_line": 118,
+        "tex_line": 353,
+        "debug": {
+          "line_number": 118,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 3
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          42038457,
+          32851230,
+          41088185
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 122,
+        "end_line": 122,
+        "tex_line": 353,
+        "debug": {
+          "line_number": 122,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 4
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          41273873,
+          32851230,
+          40323601
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 126,
+        "end_line": 126,
+        "tex_line": 353,
+        "debug": {
+          "line_number": 126,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 5
+      },
+      {
+        "type": "math",
+        "bbox": [
+          15516488,
+          39460708,
+          24626933,
+          37492532
+        ],
+        "page": 2,
+        "base_x": 15516488,
+        "base_y": 38280012,
+        "width": 139.01436,
+        "height": 18.016,
+        "depth": 12.016,
+        "start_line": 133,
+        "end_line": 133,
+        "order": 6
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          37252235,
+          32851230,
+          36301963
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 136,
+        "end_line": 136,
+        "tex_line": 361,
+        "debug": {
+          "line_number": 136,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 7
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          36301963,
+          32851230,
+          35351691
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 140,
+        "end_line": 140,
+        "tex_line": 364,
+        "debug": {
+          "line_number": 140,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 8
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          35351691,
+          32851230,
+          34401419
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 144,
+        "end_line": 144,
+        "tex_line": 364,
+        "debug": {
+          "line_number": 144,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 9
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          33746059,
+          32851230,
+          32795787
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 148,
+        "end_line": 148,
+        "tex_line": 366,
+        "debug": {
+          "line_number": 148,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 10
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          32140427,
+          32851230,
+          31190155
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 152,
+        "end_line": 152,
+        "tex_line": 367,
+        "debug": {
+          "line_number": 152,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 11
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          30687711,
+          32851230,
+          29737439
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 156,
+        "end_line": 156,
+        "tex_line": 369,
+        "debug": {
+          "line_number": 156,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 12
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          28929163,
+          32851230,
+          27978891
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 160,
+        "end_line": 160,
+        "tex_line": 371,
+        "debug": {
+          "line_number": 160,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 13
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          27323531,
+          32851230,
+          26373259
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 164,
+        "end_line": 164,
+        "tex_line": 372,
+        "debug": {
+          "line_number": 164,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 14
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          25717899,
+          32851230,
+          24767627
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 168,
+        "end_line": 168,
+        "tex_line": 380,
+        "debug": {
+          "line_number": 168,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 15
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          24767627,
+          32851230,
+          23817355
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 172,
+        "end_line": 172,
+        "tex_line": 380,
+        "debug": {
+          "line_number": 172,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 16
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          23800970,
+          32851230,
+          22850698
+        ],
+        "page": 2,
+        "column": 1,
+        "start_line": 176,
+        "end_line": 176,
+        "tex_line": 380,
+        "debug": {
+          "line_number": 176,
+          "lines_count": 1,
+          "page": 2,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 17
+      }
+    ],
+    "3": [
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          47105758,
+          21917183,
+          46099128
+        ],
+        "page": 3,
+        "base_x": 7716863,
+        "base_y": 46319328,
+        "width": 216.67969,
+        "height": 11.99998,
+        "depth": 3.35999,
+        "start_line": 186,
+        "end_line": 186,
+        "order": 1
+      },
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          44885179,
+          22797207,
+          43878549
+        ],
+        "page": 3,
+        "base_x": 7716863,
+        "base_y": 44098749,
+        "width": 230.1078,
+        "height": 11.99998,
+        "depth": 3.35999,
+        "start_line": 195,
+        "end_line": 195,
+        "order": 2
+      },
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          42664600,
+          22314993,
+          41657970
+        ],
+        "page": 3,
+        "base_x": 7716863,
+        "base_y": 41878170,
+        "width": 222.7498,
+        "height": 11.99998,
+        "depth": 3.35999,
+        "start_line": 204,
+        "end_line": 204,
+        "order": 3
+      },
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          40444021,
+          15056888,
+          39657591
+        ],
+        "page": 3,
+        "base_x": 7716863,
+        "base_y": 39657591,
+        "width": 111.9999,
+        "height": 11.99998,
+        "depth": 0.0,
+        "start_line": 213,
+        "end_line": 213,
+        "order": 4
+      },
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          38223442,
+          29160748,
+          37216812
+        ],
+        "page": 3,
+        "base_x": 7716863,
+        "base_y": 37437012,
+        "width": 327.20773,
+        "height": 11.99998,
+        "depth": 3.35999,
+        "start_line": 222,
+        "end_line": 222,
+        "order": 5
+      },
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          36002863,
+          22474901,
+          34996233
+        ],
+        "page": 3,
+        "base_x": 7716863,
+        "base_y": 35216433,
+        "width": 225.18979,
+        "height": 11.99998,
+        "depth": 3.35999,
+        "start_line": 231,
+        "end_line": 231,
+        "order": 6
+      },
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          33782284,
+          24376101,
+          32775654
+        ],
+        "page": 3,
+        "base_x": 7716863,
+        "base_y": 32995854,
+        "width": 254.19981,
+        "height": 11.99998,
+        "depth": 3.35999,
+        "start_line": 240,
+        "end_line": 240,
+        "order": 7
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          32064151,
+          32851230,
+          31113879
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 246,
+        "end_line": 246,
+        "tex_line": 404,
+        "debug": {
+          "line_number": 246,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 8
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          30680630,
+          32851230,
+          29730358
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 250,
+        "end_line": 250,
+        "tex_line": 408,
+        "debug": {
+          "line_number": 250,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 9
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          29774050,
+          32851230,
+          28823778
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 254,
+        "end_line": 254,
+        "tex_line": 408,
+        "debug": {
+          "line_number": 254,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 10
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          28434221,
+          32851230,
+          27483949
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 258,
+        "end_line": 258,
+        "tex_line": 411,
+        "debug": {
+          "line_number": 258,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 11
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          27094391,
+          32851230,
+          26144119
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 262,
+        "end_line": 262,
+        "tex_line": 414,
+        "debug": {
+          "line_number": 262,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 12
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          26297035,
+          32851230,
+          25346763
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 266,
+        "end_line": 266,
+        "tex_line": 414,
+        "debug": {
+          "line_number": 266,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 13
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          24804290,
+          32851230,
+          23854018
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 270,
+        "end_line": 270,
+        "tex_line": 419,
+        "debug": {
+          "line_number": 270,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 14
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          23810326,
+          32851230,
+          22860054
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 274,
+        "end_line": 274,
+        "tex_line": 419,
+        "debug": {
+          "line_number": 274,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 15
+      },
+      {
+        "type": "text",
+        "bbox": [
+          7292190,
+          22402523,
+          32851230,
+          21452251
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 278,
+        "end_line": 278,
+        "tex_line": 422,
+        "debug": {
+          "line_number": 278,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 16
+      },
+      {
+        "type": "heading",
+        "bbox": [
+          7716863,
+          19810471,
+          26371410,
+          18803841
+        ],
+        "page": 3,
+        "base_x": 7716863,
+        "base_y": 19024041,
+        "width": 284.6458,
+        "height": 11.99998,
+        "depth": 3.35999,
+        "start_line": 285,
+        "end_line": 285,
+        "order": 17
+      },
+      {
+        "type": "reference",
+        "bbox": [
+          7292190,
+          17753734,
+          32851230,
+          16803462
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 291,
+        "end_line": 291,
+        "tex_line": 430,
+        "debug": {
+          "line_number": 291,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 18
+      },
+      {
+        "type": "reference",
+        "bbox": [
+          7292190,
+          15828067,
+          32851230,
+          14877795
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 295,
+        "end_line": 295,
+        "tex_line": 436,
+        "debug": {
+          "line_number": 295,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 19
+      },
+      {
+        "type": "reference",
+        "bbox": [
+          7292190,
+          14311036,
+          32851230,
+          13360764
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 299,
+        "end_line": 299,
+        "tex_line": 444,
+        "debug": {
+          "line_number": 299,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 20
+      },
+      {
+        "type": "reference",
+        "bbox": [
+          7292190,
+          13360764,
+          32851230,
+          12410492
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 303,
+        "end_line": 303,
+        "tex_line": 444,
+        "debug": {
+          "line_number": 303,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 21
+      },
+      {
+        "type": "reference",
+        "bbox": [
+          7292190,
+          12454184,
+          32851230,
+          11503912
+        ],
+        "page": 3,
+        "column": 1,
+        "start_line": 307,
+        "end_line": 307,
+        "tex_line": 444,
+        "debug": {
+          "line_number": 307,
+          "lines_count": 1,
+          "page": 3,
+          "column": 1,
+          "line_width": 390.0
+        },
+        "order": 22
+      }
+    ]
+  },
+  "debug": {
+    "text_processing": []
+  }
+}

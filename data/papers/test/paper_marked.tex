@@ -1,0 +1,447 @@
+%
+%
+%
+
+%
+
+%
+%
+%
+\documentclass[12pt]{article}
+\usepackage{amsmath, amssymb, amsthm}
+
+\usepackage{zref-savepos}
+\usepackage{zref-user}
+\usepackage{layouts}
+
+\usepackage{framed}
+\usepackage{graphicx} % for \resizebox
+\usepackage{changepage} % Adjust the width of the equation
+\usepackage{adjustbox} 
+\usepackage{empheq} 
+\usepackage{caption}
+\usepackage{needspace}
+\usepackage[switch]{lineno}
+\linenumbers
+\renewcommand{\thelinenumber}{} 
+
+%
+%
+
+\theoremstyle{definition}
+%
+\newtheorem*{defn}{Definition}
+\newtheorem*{prop}{Proposition}
+\newtheorem*{theorem}{Theorem}
+
+%
+%
+
+%
+%
+%
+
+\makeatletter
+\let\old@MakeLineNo\MakeLineNo
+\def\MakeLineNo{%
+    \old@MakeLineNo
+    \zsavepos{text-\the\c@linenumber}%
+    \edef\current@linewidth{\the\linewidth}%
+    \protected@write\@auxout{}{%
+    \string\newlabel{line-\the\c@linenumber}{{page=\thepage,type=\@currenvir,line=\on@line, linewidth=\current@linewidth, textwidth=\the\textwidth, columnwidth=\the\columnwidth}}%
+    }%
+    \old@MakeLineNo
+}
+
+\newcommand{\mycaption}[1]{%
+  \captionsetup{labelformat=empty}%
+  \caption{#1}%
+  \captionsetup{labelformat=default}%
+}
+\makeatother
+
+\makeatletter
+\newif\ifinfigure
+\newif\ifintable
+
+% 进入figure/table时设置标志
+\let\orig@figure\figure
+\let\orig@endfigure\endfigure
+\renewenvironment{figure}[1][]{%
+  \infiguretrue
+  \orig@figure[#1]%
+}{%
+  \orig@endfigure
+  \infigurefalse
+}
+
+\let\orig@table\table
+\let\orig@endtable\endtable
+\renewenvironment{table}[1][]{%
+  \intabletrue
+  \orig@table[#1]%
+}{%
+  \orig@endtable
+  \intablefalse
+}
+\makeatother
+
+\usepackage{etoolbox}
+\newif\ifinfigure
+\newif\ifintable
+\newif\ifinfigurestar
+\newif\ifintablestar
+
+\AtBeginEnvironment{figure}{\infiguretrue}
+\AtEndEnvironment{figure}{\infigurefalse}
+\AtBeginEnvironment{table}{\intabletrue}
+\AtEndEnvironment{table}{\intablefalse}
+
+\AtBeginEnvironment{figure*}{\infiguretrue}
+\AtEndEnvironment{figure*}{\infigurefalse}
+\AtBeginEnvironment{table*}{\intabletrue}
+\AtEndEnvironment{table*}{\intablefalse}
+
+\makeatletter
+% 1) Counter for \fbox
+\newcounter{fboxcnt}
+
+% 2) Backup original \fbox
+\let\orig@fbox\fbox
+
+% 3) Redefine \fbox
+\renewcommand{\fbox}[1]{%
+% a) New number and save baseline position
+\refstepcounter{fboxcnt}%
+%
+% b) Measure in the dark: put content into \@tempboxa
+\setbox\@tempboxa=\hbox{#1}%
+\ifdim\wd\@tempboxa<\dimexpr\linewidth+0.5\marginparsep+0.5\marginparwidth\relax
+    % \setbox\@tempboxa=\hbox{#1}%
+\else
+    \setbox\@tempboxa=\hbox{\vbox{#1}}%
+\fi
+% c) Write to aux: width, height, depth
+\protected@write\@auxout{}{%
+\string\newlabel{width}{{\the\wd\@tempboxa}}}%
+\protected@write\@auxout{}{%
+\string\newlabel{height}{{\the\ht\@tempboxa}}}%
+\protected@write\@auxout{}{%
+\string\newlabel{depth}{{\the\dp\@tempboxa}}}%
+%
+% d) Output based on measurement results
+\setbox\@tempboxa=\hbox{#1}%
+\setlength{\fboxrule}{0pt}% You can adjust the frame line thickness here
+\setlength{\fboxsep}{0pt}
+\ifdim\wd\@tempboxa<\dimexpr\linewidth+0.5\marginparsep+0.5\marginparwidth\relax
+\orig@fbox{\zsavepos{base}#1}
+\else
+\orig@fbox{\zsavepos{base}\vbox{#1}}
+\fi
+}
+
+% 4) Auto-wrapping function for float content
+\newcommand{\autowrapfloat}[1]{%
+    \fbox{#1}% 直接使用增强的fbox包装内容
+}
+
+\let\original@includegraphics\includegraphics
+\renewcommand{\includegraphics}[2][]{%
+  \ifinfigure
+    % First put the image into a box to measure the width
+    \setbox0=\hbox{\original@includegraphics[#1]{#2}}%
+    % Get the box width
+    \dimen0=\wd0
+    % Determine if scaling is needed based on width
+    \ifdim\dimen0>\linewidth
+        \centering\fbox{\zlabel{figure}\resizebox{\linewidth}{!}{\original@includegraphics[#1]{#2}}}%
+    \else
+        \fbox{\zlabel{figure}\original@includegraphics[#1]{#2}}%
+    \fi
+  \else
+    \ifintable
+        \fbox{\zlabel{figure}\original@includegraphics[#1]{#2}}%
+    \else
+        \original@includegraphics[#1]{#2}%
+    \fi
+  \fi
+}
+
+\newcounter{fbox@tabular@level}
+\let\orig@tabular\tabular
+\let\endorig@tabular\endtabular
+\renewenvironment{tabular}[2][]{%
+    \stepcounter{fbox@tabular@level}%
+    \begin{lrbox}{\@tempboxa}%
+    \orig@tabular[#1]{#2}%
+}{%
+    \endorig@tabular
+    \end{lrbox}%
+    \ifnum\value{fbox@tabular@level}=1
+        \ifintable
+            % Measure the width and height of the table
+            \newdimen\my@tabwidth
+            \newdimen\my@tabheight
+            \my@tabwidth=\wd\@tempboxa
+            \my@tabheight=\ht\@tempboxa
+            \advance\my@tabheight by \dp\@tempboxa
+            % Judge if the height exceeds
+            \ifdim\my@tabheight>\textheight
+                % The height exceeds, scale down to 0.5
+                \fbox{\zlabel{table}\scalebox{0.7}{\usebox{\@tempboxa}}}%
+            \else
+                % Only judge the width
+                \ifdim\my@tabwidth>\linewidth
+                    \fbox{\zlabel{table}\resizebox{\linewidth}{!}{\usebox{\@tempboxa}}}%
+                \else
+                    \fbox{\zlabel{table}\usebox{\@tempboxa}}%
+                \fi
+            \fi
+        \else
+            \ifinfigure
+                \newdimen\my@tabwidth
+                \newdimen\my@tabheight
+                \my@tabwidth=\wd\@tempboxa
+                \my@tabheight=\ht\@tempboxa
+                \advance\my@tabheight by \dp\@tempboxa
+                \ifdim\my@tabheight>\textheight
+                    \fbox{\zlabel{table}\scalebox{0.5}{\usebox{\@tempboxa}}}%
+                \else
+                    \ifdim\my@tabwidth>\linewidth
+                        \fbox{\zlabel{table}\resizebox{\linewidth}{!}{\usebox{\@tempboxa}}}%
+                    \else
+                        \fbox{\zlabel{table}\usebox{\@tempboxa}}%
+                    \fi
+                \fi
+            \else
+                \usebox{\@tempboxa}%
+            \fi
+        \fi
+    \else
+        \usebox{\@tempboxa}%
+    \fi
+    \addtocounter{fbox@tabular@level}{-1}%
+}
+
+\makeatother
+
+\DeclareCaptionFormat{boxed}{\fbox{#1#2#3}}
+\captionsetup[figure]{format=boxed}
+\captionsetup[table]{format=boxed}
+
+\begin{document}
+\makeatletter
+\protected@write\@auxout{}{
+    \string\newlabel{columnwidth}{{\the\columnwidth}}
+}
+\protected@write\@auxout{}{
+    \string\newlabel{textwidth}{{\the\textwidth}}
+}
+\protected@write\@auxout{}{
+    \string\newlabel{lineheight}{{\the\baselineskip}}
+}
+\protected@write\@auxout{}{
+    \string\newlabel{linewidth}{{\the\linewidth}}
+}
+\protected@write\@auxout{}{
+    \string\newlabel{textheight}{{\the\textheight}}
+}
+\protected@write\@auxout{}{
+    \string\newlabel{paperheight}{{\the\paperheight}}
+}
+\protected@write\@auxout{}{
+    \string\newlabel{headsep}{{\the\headsep}}
+}
+\protected@write\@auxout{}{
+    \string\newlabel{footskip}{{\the\footskip}}
+}
+\makeatother
+
+\title{\vbox{\fbox{
+\zlabel{title}
+Math 250 Proof Portfolio
+}}}
+\author{Your Name}
+\date{December 4, 2019}
+
+\maketitle
+
+%
+%
+%
+\section*{\fbox{\zlabel{heading} 1. Definitions}}
+
+%
+%
+%
+
+\begin{defn}
+An integer $x$ is \textit{even}
+if $x = 2a$ for some integer $a$.
+ %
+ %
+\end{defn}
+
+\begin{defn}
+ A \textit{rectangle} is a quadrilateral
+ all of whose angles are right angles.
+A \textit{square} is a rectangle
+all of whose sides are congruent.
+\end{defn}
+
+%
+%
+%
+
+%
+\section*{\fbox{\zlabel{heading} 2. Proof by cases}}
+
+\begin{prop}
+If $X$ is a square, then $X$ is a rectangle.
+\end{prop}
+
+\begin{proof}
+ Suppose $X$ is a square.
+ 
+ I'm going to demonstrate some of the cool ways
+ that \LaTeX  can format mathematical expressions!
+ Let $s$ be the side length of $X$
+ and $A$ be the area of $X$.
+
+ Then we have $A = s^2$.
+ Now suppose that $s$ is an even integer.
+ By definition, this means that $s = 2a$ for some $a \in \mathbb{Z}$.
+ Then the area of $X$ is
+ \begin{adjustwidth}{-1em}{-1em}
+\begin{empheq}[box=\fbox]{equation*}
+\zlabel{math}
+A = s^2 = (2a)^2 = 4a^2,
+\zsavepos{math-end}
+\end{empheq}
+\end{adjustwidth}
+ which we also could have formatted over multiple lines as
+  \begin{adjustwidth}{-1em}{-1em}
+\begin{empheq}[box=\fbox]{align*}
+\zlabel{math}
+A &= s^2 \\
+     &= (2a)^2 \\
+     &= 4a^2,
+\zsavepos{math-end}
+\end{empheq}
+\end{adjustwidth}
+ which shows that $A$ is a multiple of $4$,
+ i.e., $A \equiv 0 \pmod{4}$.
+ 
+ We can format set-builder notation like this:
+ \begin{adjustwidth}{-1em}{-1em}
+\begin{empheq}[box=\fbox]{equation*}
+\zlabel{math}
+\{ 2n : n \in \mathbb{Z} \} \subseteq \{ m \in \mathbb{Z} : 4|m \}.
+\zsavepos{math-end}
+\end{empheq}
+\end{adjustwidth}
+ 
+ Now suppose that the side length of $X$
+ is a function of $t$, where $t \in \mathbb{R}$.
+ Then by the chain rule, the derivative of
+ the area is $\frac{dA}{dt} = 2s \frac{ds}{dt}$,
+ which we could also have formatted as
+ $\displaystyle \frac{dA}{dt} = 2s \frac{ds}{dt}$
+ if we wanted to make the fractions larger.
+ The net change in the area from $t=t_1$
+ to $t=t_2$ is
+ \begin{adjustwidth}{-1em}{-1em}
+\begin{empheq}[box=\fbox]{equation*}
+\zlabel{math}
+A(t_1) - A(t_2) = \int_{t_1}^{t_2} \frac{dA}{dt} \, dt.
+\zsavepos{math-end}
+\end{empheq}
+\end{adjustwidth}
+ Notice how I put a period at the end of that sentence!
+ 
+ I said this was a proof by cases, so let's see how to format lists.
+Either $X$ is small or $X$ is large. Let's consider those two cases separately:
+\begin{enumerate}
+    \item Suppose $X$ is small \dots
+    \item Suppose $X$ is large \dots
+\end{enumerate}
+Here's how to create a bulleted list:
+\begin{itemize}
+    \item \textit{Case 1:} Suppose $X$ is small \dots
+    \item \textit{Case 2:} Suppose $X$ is large \dots
+\end{itemize}
+ 
+ By the way, since a square is by definition
+ a rectangle all of whose sides are congruent,
+ $X$ is also a rectangle.
+ This completes the proof.
+ Marvel at how \LaTeX will create the ``end-of-proof-box"
+ automatically:
+\end{proof}
+
+%
+\section*{\fbox{\zlabel{heading} 3. Congruence modulo $n$}}
+
+%
+\section*{\fbox{\zlabel{heading} 4. Proof by contrapositive}}
+
+%
+\section*{\fbox{\zlabel{heading} 5. Proof by contradiction}}
+
+%
+\section*{\fbox{\zlabel{heading} 6. Induction}}
+
+%
+\section*{\fbox{\zlabel{heading} 7. A proof that a function is bijective}}
+
+%
+\section*{\fbox{\zlabel{heading} 8. The triangle inequality}}
+
+%
+\section*{\fbox{\zlabel{heading} 9. The Pythagorean theorem}}
+
+Use brackets to give a theorem a name in parentheses:
+\begin{theorem}[Pythagorean theorem]
+For every right triangle with legs of lengths $a$ and $b$
+		and hypotenuse of length $c$,
+		we have that $a^2 + b^2 = c^2$.
+\end{theorem}
+
+Compare to:
+\begin{theorem}
+This theorem does not have a name
+in parentheses since I did not use the brackets.
+\end{theorem}
+
+You could cite a source by saying something like:
+The idea of the following proof, which is originally due to Euclid,
+has been borrowed from \cite{pyth}.
+
+\begin{proof}
+    Here's the proof.
+\end{proof}
+
+%
+\section*{\fbox{\zlabel{heading} 10. A proof not from this course}}
+
+%
+%
+%
+\begin{thebibliography}{1}
+
+\bibitem{hammack} R. Hammack, \textit{Book of Proof}.
+  Third edition. 2018.
+  %
+  %
+
+\bibitem{pyth} Wikipedia contributors,
+\textit{Wikipedia},
+``Pythagorean theorem".
+https://en.wikipedia.org/w/index.php?title=
+Pythagorean\_theorem  \\
+\&oldid=918079404.
+Online; accessed October 15, 2019.
+
+  \end{thebibliography}
+
+\end{document}
