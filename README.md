@@ -21,7 +21,7 @@ Most existing document-layout datasets take a **PDF-first** route: render the pa
 
 **LaTeX2Layout asks a different question:** if the compiler already knows where every element sits, can we **instrument the source once** and read that knowledge back from compiler traces?
 
-This repository implements that path — **using the TeX compiler to recover the PDF's layout**, not parsing the rendered PDF after the fact:
+This repository implements that path—**using the TeX compiler to recover the PDF's layout**, not parsing the rendered PDF after the fact:
 
 ```
 LaTeX source  →  [instrument]  →  pdflatex  →  .aux metadata  →  layout JSON
