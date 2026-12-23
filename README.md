@@ -6,8 +6,6 @@
 [![Paper](https://img.shields.io/badge/Paper-PDF-red)](Latex2Layout.pdf)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-Official core code release for [**LaTeX2Layout: High-Fidelity, Scalable Document Layout Annotation Pipeline for Layout Detection**](https://ojs.aaai.org/index.php/AAAI/article/view/40349) (AAAI 2026).
-
 ---
 
 ## Intuition
