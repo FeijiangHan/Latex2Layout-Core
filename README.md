@@ -8,9 +8,6 @@
 
 Official core code release for [**LaTeX2Layout: High-Fidelity, Scalable Document Layout Annotation Pipeline for Layout Detection**](https://ojs.aaai.org/index.php/AAAI/article/view/40349) (AAAI 2026).
 
-> **Feijiang Han**, Zelong Wang, Bowen Wang, Xinxin Liu, Skyler Cheung, Delip Rao, Chris Callison-Burch, Lyle Ungar
-> University of Pennsylvania
-
 ---
 
 ## Intuition
